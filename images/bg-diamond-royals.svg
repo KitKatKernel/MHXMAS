@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="royalsField" cx="50%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#004687" stop-opacity="0.52"/>
+      <stop offset="52%" stop-color="#0d2b4e" stop-opacity="0.80"/>
+      <stop offset="100%" stop-color="#061224" stop-opacity="0.96"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#royalsField)"/>
+  <!-- Kauffman outfield fountain arcs -->
+  <g fill="none" stroke="#74b4e0" stroke-opacity="0.22" stroke-width="3">
+    <path d="M120 180 Q240 60 360 180"/><path d="M160 190 Q240 105 320 190"/>
+    <path d="M840 180 Q960 60 1080 180"/><path d="M880 190 Q960 105 1040 190"/>
+  </g>
+  <!-- Baseball diamond & baselines -->
+  <path d="M600 660 L150 210 A640 640 0 0 1 1050 210 Z" fill="#164028" fill-opacity="0.24" stroke="#b99863" stroke-opacity="0.26" stroke-width="4"/>
+  <polygon points="600,610 420,430 600,250 780,430" fill="#b99863" fill-opacity="0.11" stroke="#ffffff" stroke-opacity="0.26" stroke-width="3.5"/>
+  <circle cx="600" cy="430" r="24" fill="#b99863" fill-opacity="0.22" stroke="#ffffff" stroke-opacity="0.3" stroke-width="2"/>
+</svg>

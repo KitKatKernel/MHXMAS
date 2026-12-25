@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="kcField" cx="50%" cy="38%" r="68%">
+      <stop offset="0%" stop-color="#e31837" stop-opacity="0.42"/>
+      <stop offset="52%" stop-color="#143a24" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#07150e" stop-opacity="0.96"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#kcField)"/>
+  <g stroke="#ffffff" stroke-opacity="0.18" stroke-width="3">
+    <line x1="120" y1="0" x2="120" y2="720"/><line x1="240" y1="0" x2="240" y2="720"/>
+    <line x1="360" y1="0" x2="360" y2="720"/><line x1="480" y1="0" x2="480" y2="720"/>
+    <line x1="600" y1="0" x2="600" y2="720" stroke="#ffb81c" stroke-opacity="0.34" stroke-width="5"/>
+    <line x1="720" y1="0" x2="720" y2="720"/><line x1="840" y1="0" x2="840" y2="720"/>
+    <line x1="960" y1="0" x2="960" y2="720"/><line x1="1080" y1="0" x2="1080" y2="720"/>
+  </g>
+  <g stroke="#ffb81c" stroke-opacity="0.16" stroke-width="2" stroke-dasharray="10 14">
+    <line x1="0" y1="250" x2="1200" y2="250"/>
+    <line x1="0" y1="470" x2="1200" y2="470"/>
+  </g>
+  <circle cx="600" cy="360" r="115" fill="none" stroke="#ffb81c" stroke-opacity="0.18" stroke-width="4"/>
+</svg>
